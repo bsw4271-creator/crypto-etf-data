@@ -1642,7 +1642,7 @@
     {
      "ticker": "XRPZ",
      "issuer": "Franklin Templeton",
-     "netFlowUsd": 4100000
+     "netFlowUsd": 4400000
     },
     {
      "ticker": "TOXR",
@@ -1656,8 +1656,8 @@
     }
    ],
    "complete": true,
-   "fetchedAt": "2026-11-28T08:53:34.293Z",
-   "sourceUpdatedAt": "2026-11-28T08:53:39.858Z",
+   "fetchedAt": "2026-12-01T17:21:51.290Z",
+   "sourceUpdatedAt": "2026-12-01T17:21:57.521Z",
    "revisions": [
     {
      "field": "funds",
@@ -1689,8 +1689,71 @@
       }
      ],
      "replacedAt": "2026-11-28T08:53:34.293Z"
+    },
+    {
+     "field": "funds",
+     "previous": [
+      {
+       "ticker": "XRPC",
+       "issuer": "Canary",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "XRP",
+       "issuer": "Bitwise",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "XRPZ",
+       "issuer": "Franklin Templeton",
+       "netFlowUsd": 4100000
+      },
+      {
+       "ticker": "TOXR",
+       "issuer": "21Shares",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "GXRP",
+       "issuer": "Grayscale",
+       "netFlowUsd": 0
+      }
+     ],
+     "replacedAt": "2026-12-01T17:21:51.290Z"
     }
    ]
+  },
+  "2026-11-26": {
+   "funds": [
+    {
+     "ticker": "XRPC",
+     "issuer": "Canary",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "XRP",
+     "issuer": "Bitwise",
+     "netFlowUsd": null
+    },
+    {
+     "ticker": "XRPZ",
+     "issuer": "Franklin Templeton",
+     "netFlowUsd": null
+    },
+    {
+     "ticker": "TOXR",
+     "issuer": "21Shares",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "GXRP",
+     "issuer": "Grayscale",
+     "netFlowUsd": null
+    }
+   ],
+   "complete": false,
+   "fetchedAt": "2026-12-01T17:21:51.290Z",
+   "sourceUpdatedAt": "2026-12-01T17:21:57.521Z"
   },
   "2026-11-27": {
    "funds": [
@@ -1702,7 +1765,7 @@
     {
      "ticker": "XRP",
      "issuer": "Bitwise",
-     "netFlowUsd": 5400000
+     "netFlowUsd": 5700000
     },
     {
      "ticker": "XRPZ",
@@ -1721,8 +1784,73 @@
     }
    ],
    "complete": true,
-   "fetchedAt": "2026-11-28T08:53:34.293Z",
-   "sourceUpdatedAt": "2026-11-28T08:53:39.858Z"
+   "fetchedAt": "2026-12-01T17:21:51.290Z",
+   "sourceUpdatedAt": "2026-12-01T17:21:57.521Z",
+   "revisions": [
+    {
+     "field": "funds",
+     "previous": [
+      {
+       "ticker": "XRPC",
+       "issuer": "Canary",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "XRP",
+       "issuer": "Bitwise",
+       "netFlowUsd": 5400000
+      },
+      {
+       "ticker": "XRPZ",
+       "issuer": "Franklin Templeton",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "TOXR",
+       "issuer": "21Shares",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "GXRP",
+       "issuer": "Grayscale",
+       "netFlowUsd": 0
+      }
+     ],
+     "replacedAt": "2026-12-01T17:21:51.290Z"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "funds": [
+    {
+     "ticker": "XRPC",
+     "issuer": "Canary",
+     "netFlowUsd": 2300000
+    },
+    {
+     "ticker": "XRP",
+     "issuer": "Bitwise",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "XRPZ",
+     "issuer": "Franklin Templeton",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "TOXR",
+     "issuer": "21Shares",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "GXRP",
+     "issuer": "Grayscale",
+     "netFlowUsd": 0
+    }
+   ],
+   "complete": true,
+   "fetchedAt": "2026-12-01T17:21:51.290Z",
+   "sourceUpdatedAt": "2026-12-01T17:21:57.521Z"
   }
  }
 }
