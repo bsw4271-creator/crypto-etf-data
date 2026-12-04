@@ -384,9 +384,21 @@
    "sourceUpdatedAt": "2026-12-02T22:42:13.622Z"
   },
   "2026-12-03": {
+   "netFlowUsd": 800000,
+   "fetchedAt": "2026-12-04T15:54:51.141Z",
+   "sourceUpdatedAt": "2026-12-04T15:54:56.866Z",
+   "revisions": [
+    {
+     "field": "netFlowUsd",
+     "previous": 0,
+     "replacedAt": "2026-12-04T15:54:51.141Z"
+    }
+   ]
+  },
+  "2026-12-04": {
    "netFlowUsd": 0,
-   "fetchedAt": "2026-12-04T01:58:19.935Z",
-   "sourceUpdatedAt": "2026-12-04T01:58:26.179Z"
+   "fetchedAt": "2026-12-04T15:54:51.141Z",
+   "sourceUpdatedAt": "2026-12-04T15:54:56.866Z"
   }
  }
 }
