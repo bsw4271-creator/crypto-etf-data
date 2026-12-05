@@ -272,8 +272,15 @@
   },
   "2026-11-09": {
    "priceUsd": 74740.41780080694,
-   "marketCapUsd": 1503004988155.5178,
-   "fetchedAt": "2026-11-09T07:55:20.040Z"
+   "marketCapUsd": 1503008052512.6477,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1503004988155.5178,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-10": {
    "priceUsd": 75266.76731147344,
@@ -282,18 +289,39 @@
   },
   "2026-11-11": {
    "priceUsd": 73721.18379734851,
-   "marketCapUsd": 1482559250906.1104,
-   "fetchedAt": "2026-11-11T07:43:51.272Z"
+   "marketCapUsd": 1482567507678.6956,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1482559250906.1104,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-12": {
    "priceUsd": 73974.39237853957,
-   "marketCapUsd": 1487683692425.587,
-   "fetchedAt": "2026-11-12T08:17:45.033Z"
+   "marketCapUsd": 1487691089864.825,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1487683692425.587,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-13": {
    "priceUsd": 71371.98179897292,
-   "marketCapUsd": 1435378412886.94,
-   "fetchedAt": "2026-11-13T07:53:26.415Z"
+   "marketCapUsd": 1435381981486.0298,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1435378412886.94,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-14": {
    "priceUsd": 68313.70902611547,
@@ -307,8 +335,15 @@
   },
   "2026-11-16": {
    "priceUsd": 65305.28100747828,
-   "marketCapUsd": 1313455468305.8333,
-   "fetchedAt": "2026-11-16T07:57:08.246Z"
+   "marketCapUsd": 1313458537654.0408,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1313455468305.8333,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-17": {
    "priceUsd": 64840.87214441952,
@@ -317,18 +352,39 @@
   },
   "2026-11-18": {
    "priceUsd": 64889.41287553966,
-   "marketCapUsd": 1305153400540.4055,
-   "fetchedAt": "2026-11-18T08:30:02.355Z"
+   "marketCapUsd": 1305157423684.004,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1305153400540.4055,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-19": {
    "priceUsd": 62996.68018190857,
-   "marketCapUsd": 1267089018559.9531,
-   "fetchedAt": "2026-11-19T08:45:34.835Z"
+   "marketCapUsd": 1267119949929.9226,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1267089018559.9531,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-20": {
    "priceUsd": 61921.36182012785,
-   "marketCapUsd": 1245513145521.0815,
-   "fetchedAt": "2026-11-20T08:30:22.309Z"
+   "marketCapUsd": 1245520514163.1382,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1245513145521.0815,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-21": {
    "priceUsd": 58817.925597578746,
@@ -347,8 +403,15 @@
   },
   "2026-11-24": {
    "priceUsd": 61227.54737867492,
-   "marketCapUsd": 1231684140525.756,
-   "fetchedAt": "2026-11-24T10:53:38.427Z"
+   "marketCapUsd": 1231685058938.9668,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1231684140525.756,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-25": {
    "priceUsd": 59758.920537549915,
@@ -357,8 +420,15 @@
   },
   "2026-11-26": {
    "priceUsd": 60374.147782582884,
-   "marketCapUsd": 1214566533662.6926,
-   "fetchedAt": "2026-11-26T09:29:59.216Z"
+   "marketCapUsd": 1214576133152.19,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1214566533662.6926,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-27": {
    "priceUsd": 60510.39794228515,
@@ -367,38 +437,92 @@
   },
   "2026-11-28": {
    "priceUsd": 59871.669109636554,
-   "marketCapUsd": 1204493748772.4849,
-   "fetchedAt": "2026-11-28T08:53:34.293Z"
+   "marketCapUsd": 1204518475771.8271,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1204493748772.4849,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-29": {
    "priceUsd": 59331.44831840097,
-   "marketCapUsd": 1193625627410.9668,
-   "fetchedAt": "2026-11-29T08:41:49.183Z"
+   "marketCapUsd": 1193674575855.8296,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1193625627410.9668,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-11-30": {
    "priceUsd": 59962.53877745269,
-   "marketCapUsd": 1206321857934.385,
-   "fetchedAt": "2026-11-30T09:50:09.282Z"
+   "marketCapUsd": 1206395491932.0037,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1206321857934.385,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-12-01": {
    "priceUsd": 59551.72759038619,
-   "marketCapUsd": 1198057189283.82,
-   "fetchedAt": "2026-12-01T17:21:51.290Z"
+   "marketCapUsd": 1198153960841.1545,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1198057189283.82,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-12-02": {
    "priceUsd": 59632.82396087672,
-   "marketCapUsd": 1199807945631.0425,
-   "fetchedAt": "2026-12-02T22:42:08.220Z"
+   "marketCapUsd": 1199811702498.9521,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1199807945631.0425,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-12-03": {
    "priceUsd": 58890.48747885905,
-   "marketCapUsd": 1184872191288.0833,
-   "fetchedAt": "2026-12-04T01:58:19.935Z"
+   "marketCapUsd": 1184902755451.0847,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1184872191288.0833,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
   },
   "2026-12-04": {
    "priceUsd": 52885.58287820275,
-   "marketCapUsd": 1064053961090.7235,
-   "fetchedAt": "2026-12-04T01:58:19.935Z"
+   "marketCapUsd": 1064103726424.2119,
+   "fetchedAt": "2026-12-05T08:59:35.888Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1064053961090.7235,
+     "replacedAt": "2026-12-05T08:59:35.888Z"
+    }
+   ]
+  },
+  "2026-12-05": {
+   "priceUsd": 45365.091642428415,
+   "marketCapUsd": 912742241463.7865,
+   "fetchedAt": "2026-12-05T08:59:35.888Z"
   }
  }
 }
