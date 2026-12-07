@@ -1,40 +1,40 @@
 {
- "runAt": "2026-12-06T08:50:02.623Z",
+ "runAt": "2026-12-07T09:47:53.196Z",
  "flows": {
   "BTC": {
    "ok": true,
-   "added": 1,
+   "added": 2,
    "revised": 0,
-   "latestDate": "2026-12-05",
-   "totalDays": 63
+   "latestDate": "2026-12-07",
+   "totalDays": 65
   },
   "ETH": {
    "ok": true,
-   "added": 1,
+   "added": 2,
    "revised": 0,
-   "latestDate": "2026-12-05",
-   "totalDays": 63
+   "latestDate": "2026-12-07",
+   "totalDays": 65
   },
   "SOL": {
    "ok": true,
-   "added": 1,
+   "added": 2,
    "revised": 0,
-   "latestDate": "2026-12-05",
-   "totalDays": 63
+   "latestDate": "2026-12-07",
+   "totalDays": 65
   },
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 2,
    "revised": 0,
-   "latestDate": "2026-12-05",
-   "totalDays": 63
+   "latestDate": "2026-12-07",
+   "totalDays": 65
   },
   "HYPE": {
    "ok": true,
-   "added": 1,
+   "added": 2,
    "revised": 0,
-   "latestDate": "2026-12-05",
-   "totalDays": 63
+   "latestDate": "2026-12-07",
+   "totalDays": 65
   },
   "LTC": {
    "ok": true,
@@ -83,49 +83,49 @@
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   },
   "ETH": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   },
   "SOL": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   },
   "XRP": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   },
   "HYPE": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   },
   "LTC": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   },
   "NEAR": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   },
   "ZEC": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-06"
+   "latestDate": "2026-12-07"
   }
  }
 }
