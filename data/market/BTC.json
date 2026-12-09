@@ -284,8 +284,15 @@
   },
   "2026-11-10": {
    "priceUsd": 75266.76731147344,
-   "marketCapUsd": 1513618905572.7002,
-   "fetchedAt": "2026-11-10T08:23:52.676Z"
+   "marketCapUsd": 1513620561441.581,
+   "fetchedAt": "2026-12-09T12:43:40.051Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 1513618905572.7002,
+     "replacedAt": "2026-12-09T12:43:40.051Z"
+    }
+   ]
   },
   "2026-11-11": {
    "priceUsd": 73721.18379734851,
@@ -521,23 +528,56 @@
   },
   "2026-12-05": {
    "priceUsd": 45365.091642428415,
-   "marketCapUsd": 912742241463.7865,
-   "fetchedAt": "2026-12-05T08:59:35.888Z"
+   "marketCapUsd": 912803348242.2289,
+   "fetchedAt": "2026-12-09T12:43:40.051Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 912742241463.7865,
+     "replacedAt": "2026-12-09T12:43:40.051Z"
+    }
+   ]
   },
   "2026-12-06": {
    "priceUsd": 43042.3858409438,
-   "marketCapUsd": 866009574940.8512,
-   "fetchedAt": "2026-12-06T08:50:02.623Z"
+   "marketCapUsd": 866085975175.7189,
+   "fetchedAt": "2026-12-09T12:43:40.051Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 866009574940.8512,
+     "replacedAt": "2026-12-09T12:43:40.051Z"
+    }
+   ]
   },
   "2026-12-07": {
    "priceUsd": 46403.45911215113,
-   "marketCapUsd": 933634117077.0474,
-   "fetchedAt": "2026-12-07T09:47:53.196Z"
+   "marketCapUsd": 933737086352.8173,
+   "fetchedAt": "2026-12-09T12:43:40.051Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 933634117077.0474,
+     "replacedAt": "2026-12-09T12:43:40.051Z"
+    }
+   ]
   },
   "2026-12-08": {
    "priceUsd": 47418.04283945635,
-   "marketCapUsd": 954047465576.6488,
-   "fetchedAt": "2026-12-08T11:50:40.006Z"
+   "marketCapUsd": 954171795684.9739,
+   "fetchedAt": "2026-12-09T12:43:40.051Z",
+   "revisions": [
+    {
+     "field": "marketCapUsd",
+     "previous": 954047465576.6488,
+     "replacedAt": "2026-12-09T12:43:40.051Z"
+    }
+   ]
+  },
+  "2026-12-09": {
+   "priceUsd": 47300.27622161948,
+   "marketCapUsd": 951818876193.3899,
+   "fetchedAt": "2026-12-09T12:43:40.051Z"
   }
  }
 }
