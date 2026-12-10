@@ -456,14 +456,33 @@
    ]
   },
   "2026-12-08": {
-   "netFlowUsd": -22600000,
-   "fetchedAt": "2026-12-09T12:43:40.051Z",
-   "sourceUpdatedAt": "2026-12-09T12:43:42.319Z"
+   "netFlowUsd": -10400000,
+   "fetchedAt": "2026-12-10T15:21:32.679Z",
+   "sourceUpdatedAt": "2026-12-10T15:21:35.055Z",
+   "revisions": [
+    {
+     "field": "netFlowUsd",
+     "previous": -22600000,
+     "replacedAt": "2026-12-10T15:21:32.679Z"
+    }
+   ]
   },
   "2026-12-09": {
+   "netFlowUsd": 6100000,
+   "fetchedAt": "2026-12-10T15:21:32.679Z",
+   "sourceUpdatedAt": "2026-12-10T15:21:35.055Z",
+   "revisions": [
+    {
+     "field": "netFlowUsd",
+     "previous": 0,
+     "replacedAt": "2026-12-10T15:21:32.679Z"
+    }
+   ]
+  },
+  "2026-12-10": {
    "netFlowUsd": 0,
-   "fetchedAt": "2026-12-09T12:43:40.051Z",
-   "sourceUpdatedAt": "2026-12-09T12:43:42.319Z"
+   "fetchedAt": "2026-12-10T15:21:32.679Z",
+   "sourceUpdatedAt": "2026-12-10T15:21:35.055Z"
   }
  }
 }
