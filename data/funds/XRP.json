@@ -2206,6 +2206,38 @@
    "complete": true,
    "fetchedAt": "2026-12-11T16:21:26.184Z",
    "sourceUpdatedAt": "2026-12-11T16:21:33.134Z"
+  },
+  "2026-12-11": {
+   "funds": [
+    {
+     "ticker": "XRPC",
+     "issuer": "Canary",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "XRP",
+     "issuer": "Bitwise",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "XRPZ",
+     "issuer": "Franklin Templeton",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "TOXR",
+     "issuer": "21Shares",
+     "netFlowUsd": 0
+    },
+    {
+     "ticker": "GXRP",
+     "issuer": "Grayscale",
+     "netFlowUsd": 0
+    }
+   ],
+   "complete": true,
+   "fetchedAt": "2026-12-12T15:34:30.851Z",
+   "sourceUpdatedAt": "2026-12-12T15:34:36.927Z"
   }
  }
 }
