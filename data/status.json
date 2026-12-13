@@ -1,58 +1,58 @@
 {
- "runAt": "2026-12-12T15:34:30.851Z",
+ "runAt": "2026-12-13T14:24:49.931Z",
  "flows": {
   "BTC": {
    "ok": true,
    "added": 1,
-   "revised": 2,
-   "latestDate": "2026-12-12",
-   "totalDays": 70
+   "revised": 0,
+   "latestDate": "2026-12-13",
+   "totalDays": 71
   },
   "ETH": {
    "ok": true,
    "added": 1,
-   "revised": 2,
-   "latestDate": "2026-12-12",
-   "totalDays": 70
+   "revised": 0,
+   "latestDate": "2026-12-13",
+   "totalDays": 71
   },
   "SOL": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12",
-   "totalDays": 70
+   "latestDate": "2026-12-13",
+   "totalDays": 71
   },
   "XRP": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12",
-   "totalDays": 70
+   "latestDate": "2026-12-13",
+   "totalDays": 71
   },
   "HYPE": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12",
-   "totalDays": 70
+   "latestDate": "2026-12-13",
+   "totalDays": 71
   },
   "LTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-11",
    "totalDays": 49
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-11",
    "totalDays": 49
   },
   "ZEC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-11",
    "totalDays": 49
@@ -61,19 +61,19 @@
  "funds": {
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-11"
   },
   "LTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-11"
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-11"
   }
@@ -83,49 +83,49 @@
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   },
   "ETH": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   },
   "SOL": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   },
   "XRP": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   },
   "HYPE": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   },
   "LTC": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   },
   "NEAR": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   },
   "ZEC": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-12"
+   "latestDate": "2026-12-13"
   }
  }
 }
