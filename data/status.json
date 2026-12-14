@@ -1,40 +1,40 @@
 {
- "runAt": "2026-12-13T14:24:49.931Z",
+ "runAt": "2026-12-14T15:36:22.251Z",
  "flows": {
   "BTC": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13",
-   "totalDays": 71
+   "latestDate": "2026-12-14",
+   "totalDays": 72
   },
   "ETH": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13",
-   "totalDays": 71
+   "latestDate": "2026-12-14",
+   "totalDays": 72
   },
   "SOL": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13",
-   "totalDays": 71
+   "latestDate": "2026-12-14",
+   "totalDays": 72
   },
   "XRP": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13",
-   "totalDays": 71
+   "latestDate": "2026-12-14",
+   "totalDays": 72
   },
   "HYPE": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13",
-   "totalDays": 71
+   "latestDate": "2026-12-14",
+   "totalDays": 72
   },
   "LTC": {
    "ok": true,
@@ -83,49 +83,49 @@
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   },
   "ETH": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   },
   "SOL": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   },
   "XRP": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   },
   "HYPE": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   },
   "LTC": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   },
   "NEAR": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   },
   "ZEC": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-13"
+   "latestDate": "2026-12-14"
   }
  }
 }
