@@ -1,17 +1,17 @@
 {
- "runAt": "2026-12-17T07:13:53.287Z",
+ "runAt": "2026-12-17T14:20:45.026Z",
  "flows": {
   "BTC": {
    "ok": true,
    "added": 0,
-   "revised": 1,
+   "revised": 0,
    "latestDate": "2026-12-16",
    "totalDays": 74
   },
   "ETH": {
    "ok": true,
    "added": 0,
-   "revised": 1,
+   "revised": 0,
    "latestDate": "2026-12-16",
    "totalDays": 74
   },
@@ -32,27 +32,27 @@
   "HYPE": {
    "ok": true,
    "added": 0,
-   "revised": 1,
+   "revised": 0,
    "latestDate": "2026-12-16",
    "totalDays": 74
   },
   "LTC": {
    "ok": true,
-   "added": 1,
-   "revised": 0,
+   "added": 0,
+   "revised": 1,
    "latestDate": "2026-12-16",
    "totalDays": 52
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-16",
    "totalDays": 52
   },
   "ZEC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-16",
    "totalDays": 52
@@ -61,19 +61,19 @@
  "funds": {
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-16"
   },
   "LTC": {
    "ok": true,
-   "added": 1,
-   "revised": 0,
+   "added": 0,
+   "revised": 1,
    "latestDate": "2026-12-16"
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-16"
   }
@@ -81,49 +81,49 @@
  "market": {
   "BTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   },
   "ETH": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   },
   "SOL": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   },
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   },
   "HYPE": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   },
   "LTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   },
   "ZEC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-17"
   }
