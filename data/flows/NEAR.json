@@ -267,6 +267,11 @@
    "netFlowUsd": 1000000,
    "fetchedAt": "2026-12-18T06:31:49.007Z",
    "sourceUpdatedAt": "2026-12-18T06:32:01.016Z"
+  },
+  "2026-12-18": {
+   "netFlowUsd": 0,
+   "fetchedAt": "2026-12-19T06:09:16.526Z",
+   "sourceUpdatedAt": "2026-12-19T06:09:27.803Z"
   }
  }
 }
