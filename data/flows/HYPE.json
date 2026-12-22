@@ -490,9 +490,16 @@
    "sourceUpdatedAt": "2026-12-20T13:16:12.241Z"
   },
   "2026-12-21": {
-   "netFlowUsd": 0,
-   "fetchedAt": "2026-12-21T16:51:47.579Z",
-   "sourceUpdatedAt": "2026-12-21T16:51:55.622Z"
+   "netFlowUsd": 2900000,
+   "fetchedAt": "2026-12-22T07:30:25.185Z",
+   "sourceUpdatedAt": "2026-12-22T07:30:32.709Z",
+   "revisions": [
+    {
+     "field": "netFlowUsd",
+     "previous": 0,
+     "replacedAt": "2026-12-22T07:30:25.185Z"
+    }
+   ]
   }
  }
 }
