@@ -681,12 +681,25 @@
     {
      "ticker": "LTCC",
      "issuer": "Canary",
-     "netFlowUsd": -200000
+     "netFlowUsd": 0
     }
    ],
    "complete": true,
-   "fetchedAt": "2026-12-23T07:12:11.283Z",
-   "sourceUpdatedAt": "2026-12-23T07:12:21.179Z"
+   "fetchedAt": "2026-12-23T14:51:12.065Z",
+   "sourceUpdatedAt": "2026-12-23T14:51:21.919Z",
+   "revisions": [
+    {
+     "field": "funds",
+     "previous": [
+      {
+       "ticker": "LTCC",
+       "issuer": "Canary",
+       "netFlowUsd": -200000
+      }
+     ],
+     "replacedAt": "2026-12-23T14:51:12.065Z"
+    }
+   ]
   }
  }
 }
