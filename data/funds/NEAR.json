@@ -686,6 +686,18 @@
    "complete": true,
    "fetchedAt": "2026-12-24T07:23:19.700Z",
    "sourceUpdatedAt": "2026-12-24T07:23:32.750Z"
+  },
+  "2026-12-24": {
+   "funds": [
+    {
+     "ticker": "NRR",
+     "issuer": "Bitwise",
+     "netFlowUsd": 0
+    }
+   ],
+   "complete": true,
+   "fetchedAt": "2026-12-25T07:38:26.335Z",
+   "sourceUpdatedAt": "2026-12-25T07:38:37.104Z"
   }
  }
 }
