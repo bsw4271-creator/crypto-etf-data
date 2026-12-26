@@ -1,40 +1,40 @@
 {
- "runAt": "2026-12-26T07:13:53.864Z",
+ "runAt": "2026-12-26T14:09:49.743Z",
  "flows": {
   "BTC": {
    "ok": true,
    "added": 1,
-   "revised": 1,
-   "latestDate": "2026-12-25",
-   "totalDays": 83
+   "revised": 0,
+   "latestDate": "2026-12-26",
+   "totalDays": 84
   },
   "ETH": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-25",
-   "totalDays": 83
+   "latestDate": "2026-12-26",
+   "totalDays": 84
   },
   "SOL": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-25",
-   "totalDays": 83
+   "latestDate": "2026-12-26",
+   "totalDays": 84
   },
   "XRP": {
    "ok": true,
    "added": 1,
-   "revised": 1,
-   "latestDate": "2026-12-25",
-   "totalDays": 83
+   "revised": 0,
+   "latestDate": "2026-12-26",
+   "totalDays": 84
   },
   "HYPE": {
    "ok": true,
    "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-25",
-   "totalDays": 83
+   "latestDate": "2026-12-26",
+   "totalDays": 84
   },
   "LTC": {
    "ok": true,
@@ -62,7 +62,7 @@
   "XRP": {
    "ok": true,
    "added": 0,
-   "revised": 1,
+   "revised": 0,
    "latestDate": "2026-12-24"
   },
   "LTC": {
@@ -81,49 +81,49 @@
  "market": {
   "BTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   },
   "ETH": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   },
   "SOL": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   },
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   },
   "HYPE": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   },
   "LTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   },
   "ZEC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-26"
   }
