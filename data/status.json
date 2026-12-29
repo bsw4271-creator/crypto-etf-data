@@ -1,40 +1,40 @@
 {
- "runAt": "2026-12-28T08:17:57.412Z",
+ "runAt": "2026-12-29T01:17:19.927Z",
  "flows": {
   "BTC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-27",
-   "totalDays": 85
+   "latestDate": "2026-12-28",
+   "totalDays": 86
   },
   "ETH": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-27",
-   "totalDays": 85
+   "latestDate": "2026-12-28",
+   "totalDays": 86
   },
   "SOL": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-27",
-   "totalDays": 85
+   "latestDate": "2026-12-28",
+   "totalDays": 86
   },
   "XRP": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-27",
-   "totalDays": 85
+   "latestDate": "2026-12-28",
+   "totalDays": 86
   },
   "HYPE": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-27",
-   "totalDays": 85
+   "latestDate": "2026-12-28",
+   "totalDays": 86
   },
   "LTC": {
    "ok": true,
@@ -81,51 +81,51 @@
  "market": {
   "BTC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   },
   "ETH": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   },
   "SOL": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   },
   "XRP": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   },
   "HYPE": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   },
   "LTC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   },
   "NEAR": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   },
   "ZEC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-28"
+   "latestDate": "2026-12-29"
   }
  }
 }
