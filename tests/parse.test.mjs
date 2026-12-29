@@ -9,6 +9,14 @@ test("자산 합계 유출입: 백만 달러를 달러로, null은 미확인으�
   assert.deepEqual(r.rows, [{ date: "2026-10-30", netFlowUsd: -600000 }, { date: "2026-10-31", netFlowUsd: null }]);
 });
 
+test("집계 전 거래일의 0은 저장하지 않고, 다음 날 06:00 UTC부터 받는다", () => {
+  const body = { symbol: "BTC", updatedAt: "2026-12-29T01:17:20Z", days: [{ date: "2026-12-24", netFlowUsdM: 281.7 }, { date: "2026-12-28", netFlowUsdM: 0 }] };
+  const dates = (at) => parseAssetFlows("BTC", body, new Date(at)).rows.map((r) => r.date);
+  assert.deepEqual(dates("2026-12-28T14:30:00Z"), ["2026-12-24"]);
+  assert.deepEqual(dates("2026-12-29T05:59:59Z"), ["2026-12-24"]);
+  assert.deepEqual(dates("2026-12-29T06:00:00Z"), ["2026-12-24", "2026-12-28"]);
+});
+
 test("미래 날짜·중복 날짜·다른 종목 응답은 거부", () => {
   assert.throws(() => parseAssetFlows("BTC", { symbol: "BTC", updatedAt: "2026-11-01T00:00:00Z", days: [{ date: "2026-11-03", netFlowUsdM: 1 }] }, NOW));
   assert.throws(() => parseAssetFlows("BTC", { symbol: "BTC", updatedAt: "2026-11-01T00:00:00Z", days: [{ date: "2026-10-30", netFlowUsdM: 1 }, { date: "2026-10-30", netFlowUsdM: 2 }] }, NOW));
