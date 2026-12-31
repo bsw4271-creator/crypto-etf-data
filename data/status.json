@@ -1,37 +1,37 @@
 {
- "runAt": "2026-12-31T07:17:23.842Z",
+ "runAt": "2026-12-31T07:55:59.923Z",
  "flows": {
   "BTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30",
    "totalDays": 88
   },
   "ETH": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30",
    "totalDays": 88
   },
   "SOL": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30",
    "totalDays": 88
   },
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30",
    "totalDays": 88
   },
   "HYPE": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30",
    "totalDays": 88
@@ -45,14 +45,14 @@
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30",
    "totalDays": 61
   },
   "ZEC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30",
    "totalDays": 61
@@ -61,7 +61,7 @@
  "funds": {
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30"
   },
@@ -73,7 +73,7 @@
   },
   "NEAR": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2026-12-30"
   }
