@@ -1,37 +1,37 @@
 {
- "runAt": "2027-01-02T07:17:16.819Z",
+ "runAt": "2027-01-02T07:41:42.634Z",
  "flows": {
   "BTC": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2027-01-01",
    "totalDays": 90
   },
   "ETH": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2027-01-01",
    "totalDays": 90
   },
   "SOL": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2027-01-01",
    "totalDays": 90
   },
   "XRP": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2027-01-01",
    "totalDays": 90
   },
   "HYPE": {
    "ok": true,
-   "added": 1,
+   "added": 0,
    "revised": 0,
    "latestDate": "2027-01-01",
    "totalDays": 90
