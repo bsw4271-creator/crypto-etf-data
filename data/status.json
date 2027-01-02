@@ -1,17 +1,17 @@
 {
- "runAt": "2027-01-01T08:11:32.771Z",
+ "runAt": "2027-01-02T01:17:14.926Z",
  "flows": {
   "BTC": {
    "ok": true,
    "added": 0,
-   "revised": 0,
+   "revised": 1,
    "latestDate": "2026-12-31",
    "totalDays": 89
   },
   "ETH": {
    "ok": true,
    "added": 0,
-   "revised": 0,
+   "revised": 1,
    "latestDate": "2026-12-31",
    "totalDays": 89
   },
@@ -38,10 +38,10 @@
   },
   "LTC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-30",
-   "totalDays": 61
+   "latestDate": "2026-12-31",
+   "totalDays": 62
   },
   "NEAR": {
    "ok": true,
@@ -62,14 +62,14 @@
   "XRP": {
    "ok": true,
    "added": 0,
-   "revised": 0,
+   "revised": 1,
    "latestDate": "2026-12-31"
   },
   "LTC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2026-12-30"
+   "latestDate": "2026-12-31"
   },
   "NEAR": {
    "ok": true,
@@ -81,51 +81,51 @@
  "market": {
   "BTC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   },
   "ETH": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   },
   "SOL": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   },
   "XRP": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   },
   "HYPE": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   },
   "LTC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   },
   "NEAR": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   },
   "ZEC": {
    "ok": true,
-   "added": 0,
+   "added": 1,
    "revised": 0,
-   "latestDate": "2027-01-01"
+   "latestDate": "2027-01-02"
   }
  }
 }

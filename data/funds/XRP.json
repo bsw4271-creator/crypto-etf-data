@@ -2857,7 +2857,7 @@
     {
      "ticker": "XRPC",
      "issuer": "Canary",
-     "netFlowUsd": 0
+     "netFlowUsd": 100000
     },
     {
      "ticker": "XRP",
@@ -2881,8 +2881,41 @@
     }
    ],
    "complete": true,
-   "fetchedAt": "2027-01-01T07:17:16.493Z",
-   "sourceUpdatedAt": "2027-01-01T07:17:22.086Z"
+   "fetchedAt": "2027-01-02T01:17:14.926Z",
+   "sourceUpdatedAt": "2027-01-02T01:17:20.763Z",
+   "revisions": [
+    {
+     "field": "funds",
+     "previous": [
+      {
+       "ticker": "XRPC",
+       "issuer": "Canary",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "XRP",
+       "issuer": "Bitwise",
+       "netFlowUsd": -1600000
+      },
+      {
+       "ticker": "XRPZ",
+       "issuer": "Franklin Templeton",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "TOXR",
+       "issuer": "21Shares",
+       "netFlowUsd": 0
+      },
+      {
+       "ticker": "GXRP",
+       "issuer": "Grayscale",
+       "netFlowUsd": 0
+      }
+     ],
+     "replacedAt": "2027-01-02T01:17:14.926Z"
+    }
+   ]
   }
  }
 }
